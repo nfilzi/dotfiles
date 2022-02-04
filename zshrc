@@ -23,6 +23,9 @@ type -a rbenv > /dev/null && eval "$(rbenv init -)"
 # Same for `./node_modules/.bin` and nodejs
 export PATH="./bin:./node_modules/.bin:${PATH}:/usr/local/sbin"
 
+# Add Elixir bin path to $PATH
+export PATH="$PATH:/usr/local/bin/elixir"
+
 # Store your own aliases in the ~/.aliases file and load the here.
 [[ -f "$HOME/.aliases" ]] && source "$HOME/.aliases"
 
@@ -33,7 +36,7 @@ export BUNDLER_EDITOR="'/Applications/Sublime Text.app/Contents/SharedSupport/bi
 
 export GIT_AUTHOR_NAME="Nicolas Filzi"
 export GIT_AUTHOR_EMAIL="nfilzi.webservices@gmail.com"
-
+export GITHUB_USERNAME="nfilzi"
 
 export RUBY_CONFIGURE_OPTS="--with-openssl-dir=$(brew --prefix openssl@1.1)"
 # export PATH="/usr/local/opt/openssl@1.1/bin:$PATH"
@@ -42,3 +45,4 @@ export RUBY_CONFIGURE_OPTS="--with-openssl-dir=$(brew --prefix openssl@1.1)"
 # export PKG_CONFIG_PATH="/usr/local/opt/openssl@1.1/lib/pkgconfig"
 
 for file in ~/code/nfilzi/dotfiles/helpers/*; do source $file; done
+export HOMEBREW_NO_AUTO_UPDATE=1
