@@ -46,3 +46,4 @@ export RUBY_CONFIGURE_OPTS="--with-openssl-dir=$(brew --prefix openssl@1.1)"
 
 for file in ~/code/nfilzi/dotfiles/helpers/*; do source $file; done
 export HOMEBREW_NO_AUTO_UPDATE=1
+export BUNDLER_EDITOR="'/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl' -a"
