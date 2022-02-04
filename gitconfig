@@ -54,8 +54,8 @@
 [branch "master"]
   mergeoptions = --no-edit
 [user]
-  email = nfilzi.webservices@gmail.com
-  name = Nicolas Filzi
+	email = nfilzi.webservices@gmail.com
+	name = Nicolas Filzi
 [filter "lfs"]
   clean = git-lfs clean -- %f
   smudge = git-lfs smudge -- %f
