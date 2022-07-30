@@ -21,6 +21,16 @@ alias vlc='/Applications/VLC.app/Contents/MacOS/VLC'
 
 alias rspecfocus="rspec --tag focus"
 
+# Overmind
+## Open overmind with Procfile.dev
+alias ovdev='overmind s -f Procfile.dev'
+
+## Connect to overmind web server
+alias ovweb='overmind connect web'
+
+## Restart overmind web process
+alias ovwebrs='overmind restart web'
+
 # Utilities
 ## Mainstream folders
 alias desktop="cd ~/Desktop"
@@ -29,21 +39,17 @@ alias dropbox="cd ~/Dropbox"
 alias gro="open ~/Dropbox/GRO && clear"
 alias thoughts="cd ~/Desktop/thoughts && st ."
 alias edit_aliases="st ~/.aliases"
-
-source "/Users/nfilzi/code/utilities/open_slack_workspaces"
-alias open_slack=open_slack_workspaces
-
-alias cantine_to_eventbrite="ruby ~/Desktop/eventbrite-setup-collab-cantine/main.rb"
+alias switch_git_config="~/code/bin/switch_git_config.rb"
 
 # Coding folders
 alias work="cd ~/work"
-alias code="cd ~/code/learning"
+alias learning="cd ~/code/learning"
 alias cs="open ~/Dropbox/library/cs"
 alias studies="cd ~/Desktop/learning/studies"
+alias utils="cd ~/code/utils"
 
 # Projects
 alias projects="cd ~/Desktop/projects"
-alias moviezz="cd ~/work/projects/moviezz"
 
 alias www="cd ~/Downloads/website-notion"
 alias solid="cd ~/Desktop/solid-ruby-design"
@@ -60,19 +66,26 @@ alias lgt="cd ~/work/freelance/deuxio/la_growth_team"
 alias dgz="cd ~/work/freelance/diggerz/app"
 alias cap="cd ~/work/freelance/premiercap"
 alias rdf="cd ~/work/freelance/drakkr/robin_des_fermes"
-alias mvz="cd ~/work/projects/moviezz/web-app"
-alias drg="cd ~/work/project-studio/drg/drg-app"
-alias av="cd ~/work/project-studio/astreinte-vitale/web-app"
+alias wtd="cd ~/work/freelance/cantine/wday/web2day-swapcard-sync"
+alias guest="cd ~/work/freelance/guest-suite"
+alias ktz="cd ~/work/freelance/kuartz"
+
+# stellaire.studio
+alias stellaire="cd ~/work/stellaire"
+alias mvz="cd ~/work/stellaire/moviezz/web-app"
+alias kwali="cd ~/work/stellaire/kwali/kwali-app"
+alias av="cd ~/work/stellaire/astreinte-vitale/web-app"
 
 ## Coaching
 alias coaching="cd ~/work/coaching"
+alias high="cd ~/work/coaching/high-stickers"
 
 ## Teaching @ Le Wagon
 alias wagon="cd ~/work/lewagon"
 alias nantes="cd ~/work/lewagon/cities/nantes"
 alias rennes="cd ~/work/lewagon/cities/rennes"
 alias amsterdam="cd ~/work/lewagon/cities/amsterdam"
-alias current_batch="cd ~/work/lewagon/cities/nantes/batch797"
+alias current_batch="cd ~/work/lewagon/cities/nantes/batch927"
 
 # Windows software launching utilities
 alias gw="open ~/Applications/CrossOver/Gw.app"

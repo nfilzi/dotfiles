@@ -29,6 +29,8 @@
   # Clean merged branches
   sweep = !git branch --merged master | grep -v 'master$' | xargs git branch -d && git remote prune origin
 
+  sweep-main = !git branch --merged main | grep -v 'main$' | xargs git branch -d && git remote prune origin
+
   # http://www.jukie.net/bart/blog/pimping-out-git-log
   lg = log --graph --all --pretty=format:'%Cred%h%Creset - %s %Cgreen(%cr) %C(bold blue)%an%Creset %C(yellow)%d%Creset'
 
@@ -64,6 +66,7 @@
 [credential]
   helper = osxkeychain
 [github]
-  user = nfilzi
+	user = nfilzi
+	token = !security find-internet-password -a nfilzi -s github.com -l 'ghi token' -w
 [ghi]
   token = !security find-internet-password -a nfilzi -s github.com -l 'ghi token' -w

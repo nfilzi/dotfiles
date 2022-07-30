@@ -21,6 +21,7 @@ initrb() {
   echo "*************************************"
   bundle init
   bundle add "pry-byebug"
+  bundle add "keepgoing"
   echo "*************************************"
 
   echo "Adding basic setup in 'main.rb'.."

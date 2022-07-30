@@ -47,3 +47,16 @@ export RUBY_CONFIGURE_OPTS="--with-openssl-dir=$(brew --prefix openssl@1.1)"
 for file in ~/code/nfilzi/dotfiles/helpers/*; do source $file; done
 export HOMEBREW_NO_AUTO_UPDATE=1
 export BUNDLER_EDITOR="'/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl' -a"
+
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"  # This loads nvm
+[ -s "$NVM_DIR/bash_completion" ] && . "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+# Add nfilzi bin folder to PATH
+export PATH="$PATH:$HOME/code/bin"
+
+# Add python2 bin installed through pyenv for node-sass old node-gyp support...
+PATH=$(pyenv root)/shims:$PATH
+
+# Disable spring
+export DISABLE_SPRING=true
